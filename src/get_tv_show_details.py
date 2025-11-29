@@ -110,6 +110,7 @@ def get_shows():
             )
         )
     ]
+    shows.sort()
     return shows
 
 
